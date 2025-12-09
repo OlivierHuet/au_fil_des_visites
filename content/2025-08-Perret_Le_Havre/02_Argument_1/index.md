@@ -1,4 +1,4 @@
-# Un Âge d'Or au Goût Amer
+# Un âge d'or au goût amer
 
 * **Point A:** Le Havre, un port commercial florissant au 19ème siècle.
 * **Point B:** Une prospérité ternie par une insalubrité notoire ("Capitale de la tuberculose").
