@@ -1,9 +1,22 @@
-# Septembre 1944 : Le Havre est bombardé.
++++
+title = "Ce que promettent les petites choses"
+linkTitle = "Ouverture"
+summary = "Une vie à portée de main : quatre objets pour entrevoir le quotidien promis par l'appartement Perret."
+weight = 1
+layout = "perret"
+draft = false
 
- Le bombardement donne un coup d'accélarateur à la modernité.<!--more--> La majorité des havrais qui revienne après la guerre ne retrouve plus rien de ce qu'ils ont connu. 
- 
- En particulier l'hotel de ville est détruit, seule au milieu des ruines la Basilique Notre Dame a résisté.
- 
-  C'est l'opportunité d'oublier le passé pesant et de se trouner vers la prospérité que promet dans tous les domaines le progrès des sciences et des techniques.
-  
-  La destruction du Havre en 1944 se lit comme une page qui se tourne, passant d'une vie laborieuse
+[[resources]]
+src = "armoire-perret.webp"
+title = "Armoire ouverte de l'appartement témoin, remplie de vêtements variés et colorés."
+[resources.params]
+caption = "L'armoire de l'appartement témoin Perret. Photographie de visite."
++++
+
+Une armoire pleine de vêtements. Une desserte où les objets attendent. Un plateau à fromage jaune. Une boîte à couture ouverte près d'un fauteuil.
+
+Dans l'appartement témoin Perret, ces petites choses retiennent le regard. Elles semblent parler moins de construction que de journées à venir. Comment s'habiller, partager un repas, occuper une soirée ? Quelle place pour les enfants, pour le repos, pour le plaisir ?
+
+Après les destructions, il fallait retrouver un toit. Mais dans ces objets se laisse peut-être deviner autre chose : le désir d'une vie moins soumise à la nécessité.
+
+Qu'est-ce qui pouvait séduire dans l'achat d'un appartement Perret ? La réponse tient peut-être aussi dans ce quotidien promis.

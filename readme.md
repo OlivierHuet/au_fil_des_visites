@@ -57,3 +57,21 @@ Le dossier `public/` contient des fichiers générés et est actuellement suivi
 par Git. Le serveur ou une génération locale peut les modifier : examiner
 `git status` avant le commit et ne pas ajouter de modifications involontaires.
 Le workflow génère également le site pour son déploiement.
+
+## Parcours Perret
+
+Le contenu de `content/2025-08-Perret_Le_Havre/` suit le
+[brouillon centré sur les objets](_documentation/Brouillon_recit_Perret_Objets.md) :
+une ouverture, quatre objets et une conclusion. Le champ `weight` fixe l'ordre
+des six étapes dans le sommaire et la navigation Nibble.
+
+Les mises en page locales `layouts/_default/perret.html` et
+`layouts/_default/perret-index.html` conservent l'habillage du thème et ajoutent
+les légendes ainsi qu'un sommaire, sans modifier les autres visites. Les textes
+alternatifs des images et leurs légendes sont définis dans les métadonnées
+`resources` de chaque page.
+
+Les images publiées sont des copies WebP allégées, sans métadonnées EXIF.
+Les originaux restent dans `_documentation/`. Les variantes générées de
+l'armoire à linge et du plateau à fromage sont explicitement signalées dans
+leurs légendes ; les autres images sont des photographies de visite.

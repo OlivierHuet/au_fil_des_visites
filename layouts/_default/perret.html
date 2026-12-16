@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="card-body">
+  <p class="text-muted text-center">Appartement témoin Perret · Le Havre</p>
+  <h2 class="card-title text-center">{{ .Title }}</h2>
+  {{ $images := .Resources.ByType "image" }}
+  <div class="row">
+    {{ range $images }}
+    <figure class="{{ if gt (len $images) 1 }}col-sm-6{{ else }}col-12{{ end }}">
+      <img src="{{ .RelPermalink }}" class="img-fluid mx-auto" width="{{ .Width }}" height="{{ .Height }}" alt="{{ .Title }}">
+      {{ with .Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+  <div class="card-text">{{ .Content }}</div>
+  <nav class="d-flex justify-content-between mt-4" aria-label="Parcours de la visite">
+    <span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}" rel="prev">← {{ .LinkTitle }}</a>{{ end }}</span>
+    <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}" rel="next">{{ .LinkTitle }} →</a>{{ end }}</span>
+  </nav>
+  <p class="text-center mt-4"><a href="{{ .CurrentSection.RelPermalink }}">Toutes les étapes</a></p>
+</article>
+{{ end }}
